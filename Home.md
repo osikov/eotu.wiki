@@ -9,3 +9,5 @@ To setup it you need to:
     ... now read .gitattributes
     
     git checkout master
+
+Email to osykov@gmail.com for more info.
